@@ -11,3 +11,16 @@
 - 💽 SQL, PostgreSQL, Docker, GitFlow, CI/CD(GitLab)
 - ⚙️ Unix, MacOs, Понимание сетей на базовом уровне (HTTP, TCP/IP)
 
+
+```java
+public static void main(String[] args) {
+    try {
+        System.out.println("Starting life...");
+        throw new RuntimeException("Unexpected reality");
+    } catch (Exception e) {
+        System.out.println("Keep calm and debug.");
+    } finally {
+        System.out.println("Restarting...");
+    }
+}
+```
